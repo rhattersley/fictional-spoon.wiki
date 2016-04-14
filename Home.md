@@ -4,5 +4,5 @@ Welcome to the fictional-spoon wiki!
   - [ ] tri...
   - [ ] mesh
  - Indexing
-  - [ ] Simplified
+  - [x] Simplified
   - [ ] pyugrid
